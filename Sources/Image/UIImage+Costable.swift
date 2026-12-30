@@ -1,6 +1,6 @@
 //
 //  UIImage+Costable.swift
-//  SwanUIKit
+//  Swuite
 //
 //  Created by Stanislav Pletnev on 2026-07-17.
 //  Copyright © 2026 Anobisoft. Licensed under the MIT License.

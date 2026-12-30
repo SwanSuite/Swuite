@@ -1,6 +1,6 @@
 //
 //  UIImage+Resizing.swift
-//  SwanUIKit
+//  Swuite
 //
 //  Created by Stanislav Pletnev.
 //  Copyright © 2026 Anobisoft. Licensed under the MIT License.

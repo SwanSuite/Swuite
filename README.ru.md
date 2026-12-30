@@ -1,10 +1,10 @@
-# SwanUIKit
+# Swuite
 
 [![Swift 6](https://img.shields.io/badge/Swift-6-F49124.svg)](https://www.swift.org/)
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-52B1F4.svg)](https://www.swift.org/documentation/package-manager/)
 [![Platforms](https://img.shields.io/badge/platforms-iOS_%7C_tvOS-52B1F4.svg)](#требования)
-![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanUIKit?color=lightgray)
-[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/SwanUIKit?color=52B1F4)](https://github.com/SwanSuite/SwanUIKit/releases)
+![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/Swuite?color=lightgray)
+[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/Swuite?color=52B1F4)](https://github.com/SwanSuite/Swuite/releases)
 
 [![English](https://img.shields.io/badge/Language-English-EBAC73.svg)](README.md)
 
@@ -19,15 +19,15 @@ Swift 6.0 или новее. Пакет зависит от SwanCore.
 
 ## Установка
 
-Добавьте зависимость и подключите библиотечный продукт `SwanUIKit` к таргету.
+Добавьте зависимость и подключите библиотечный продукт `Swuite` к таргету.
 
 ```swift
-.package(url: "https://github.com/SwanSuite/SwanUIKit", from: "1.0.0")
+.package(url: "https://github.com/SwanSuite/Swuite", from: "1.0.0")
 ```
 
 ## Возможности
 
-Добавьте библиотеку `SwanUIKit` к своему таргету и подключите `import SwanUIKit`. Пакет предоставляет цепочки настройки представлений, вспомогательные методы Auto Layout, расширения для оформления и отступов, обработку изображений, алерты и контейнерные контроллеры. Для локальной сборки и тестов откройте `SwanSuite.xcworkspace` и выберите схему `SwanUIKit`.
+Добавьте библиотеку `Swuite` к своему таргету и подключите `import Swuite`. Пакет предоставляет цепочки настройки представлений, вспомогательные методы Auto Layout, расширения для оформления и отступов, обработку изображений, алерты и контейнерные контроллеры. Для локальной сборки и тестов откройте `SwanSuite.xcworkspace` и выберите схему `Swuite`.
 
 `TabBarController` доступен на iOS и tvOS. Свайпы от края экрана и расширения `UISwitch` доступны только на iOS.
 
@@ -42,6 +42,6 @@ Swift 6.0 или новее. Пакет зависит от SwanCore.
 
 ## Демо
 
-Откройте `Demo/SwanUIKitDemo.xcodeproj`, выберите схему `SwanUIKitDemo` и запустите приложение на iOS 17 или новее. Вкладка **Features** содержит экраны из SwanKit с отступами, адаптивными тенями, алертами и меню действий. Вкладка **Images** показывает масштабирование, изменение размера, заливку фона и образец цвета из `UIImage.Pixel`. Во вкладке **Controls** можно сменить тему, переключить индикатор активности и изменить прогресс. Выберите **Slide**, **Cover**, **Remove**, **Parallax** или **Slide & Fade**, затем нажмите на вкладку или проведите пальцем от края экрана, чтобы увидеть переход. На экране **Adaptive Shadows** выберите **Window**, **Light** или **Dark**, чтобы сравнить тень со смещением вниз в светлой теме и свечение без смещения в тёмной. Демо использует `shadow(resolving:)`, чтобы задать все параметры тени для каждой темы. Ползунки меняют расширение контура, радиус размытия, вертикальное смещение и непрозрачность. Рядом отображаются текущие значения. Настройки ползунков сохраняются отдельно для светлой и тёмной тем.
+Откройте `Demo/SwuiteDemo.xcodeproj`, выберите схему `SwuiteDemo` и запустите приложение на iOS 17 или новее. Вкладка **Features** содержит экраны из SwanKit с отступами, адаптивными тенями, алертами и меню действий. Вкладка **Images** показывает масштабирование, изменение размера, заливку фона и образец цвета из `UIImage.Pixel`. Во вкладке **Controls** можно сменить тему, переключить индикатор активности и изменить прогресс. Выберите **Slide**, **Cover**, **Remove**, **Parallax** или **Slide & Fade**, затем нажмите на вкладку или проведите пальцем от края экрана, чтобы увидеть переход. На экране **Adaptive Shadows** выберите **Window**, **Light** или **Dark**, чтобы сравнить тень со смещением вниз в светлой теме и свечение без смещения в тёмной. Демо использует `shadow(resolving:)`, чтобы задать все параметры тени для каждой темы. Ползунки меняют расширение контура, радиус размытия, вертикальное смещение и непрозрачность. Рядом отображаются текущие значения. Настройки ползунков сохраняются отдельно для светлой и тёмной тем.
 
-Запустите Product → Test на симуляторе iPhone, чтобы проверить ввод текста, жесты, действия алертов и изменение масштаба и фона изображения. Чтобы обновить проект Xcode после изменения его спецификации, выполните `xcodegen generate --spec SwanUIKit/Demo/project.yml` из корня workspace.
+Запустите Product → Test на симуляторе iPhone, чтобы проверить ввод текста, жесты, действия алертов и изменение масштаба и фона изображения. Чтобы обновить проект Xcode после изменения его спецификации, выполните `xcodegen generate --spec Swuite/Demo/project.yml` из корня workspace.

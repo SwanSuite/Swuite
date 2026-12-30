@@ -1,13 +1,13 @@
 //
 //  ViewShadowTests.swift
-//  SwanUIKit
+//  Swuite
 //
 //  Copyright © 2026 Anobisoft. Licensed under the MIT License.
 //
 
 import Testing
 import UIKit
-import SwanUIKit
+import Swuite
 
 @MainActor
 struct ViewShadowTests {

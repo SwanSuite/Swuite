@@ -1,10 +1,10 @@
-# SwanUIKit features
+# Swuite features
 
-Add the `SwanUIKit` product to your SwiftPM target. The examples use `UIKit` and `SwanUIKit`. The library requires iOS 15 or tvOS 15.
+Add the `Swuite` product to your SwiftPM target. The examples use `UIKit` and `Swuite`. The library requires iOS 15 or tvOS 15.
 
 ```swift
 import UIKit
-import SwanUIKit
+import Swuite
 ```
 
 ## View configuration and Auto Layout

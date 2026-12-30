@@ -1,6 +1,6 @@
 //
-//  SwanUIKitUITests.swift
-//  SwanUIKitDemo
+//  SwuiteUITests.swift
+//  SwuiteDemo
 //
 //  Created by Stanislav Pletnev on 2026-07-19.
 //  Copyright © 2026 Anobisoft. Licensed under the MIT License.
@@ -8,7 +8,7 @@
 
 import XCTest
 
-final class SwanUIKitUITests: XCTestCase {
+final class SwuiteUITests: XCTestCase {
     @MainActor
     func testRootContainerSizesAnEmbeddedViewToTheWindow() {
         let app = XCUIApplication()

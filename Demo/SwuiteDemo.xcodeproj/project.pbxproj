@@ -8,10 +8,10 @@
 
 /* Begin PBXBuildFile section */
 		01DE8659D9778433F8F8A6B5 /* PaddingShowcaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11697656B9D295FC1B60C80F /* PaddingShowcaseViewController.swift */; };
-		0CB63B740183307D447C4F25 /* SwanUIKitUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E32A95719BDA39CC81925FA6 /* SwanUIKitUITests.swift */; };
+		0CB63B740183307D447C4F25 /* SwuiteUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E32A95719BDA39CC81925FA6 /* SwuiteUITests.swift */; };
 		12C1D821E15A86F14B6B454B /* AlertShowcaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 461587714A117C2CA6EA83AE /* AlertShowcaseViewController.swift */; };
 		3221F6001221C17819091297 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92DA421DFF8392FCE3C482C0 /* AppDelegate.swift */; };
-		34D002CDAF188F1CFC57B76C /* SwanUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6C75C20E2ED5FB2BC0FEC383 /* SwanUIKit */; };
+		34D002CDAF188F1CFC57B76C /* Swuite in Frameworks */ = {isa = PBXBuildFile; productRef = 6C75C20E2ED5FB2BC0FEC383 /* Swuite */; };
 		4260742971770A148572CCF9 /* DemoTestConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E7FFE0FA686B3E921CD3997 /* DemoTestConfiguration.swift */; };
 		465F22F350B6447F5605C70F /* ControlsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA00C2EF9D498FD46C21541 /* ControlsViewController.swift */; };
 		522C371E23F8BB2AF4E46B8C /* FeatureListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A235950DE35D8788638D76F2 /* FeatureListViewController.swift */; };
@@ -27,7 +27,7 @@
 			containerPortal = 561C17BBE62CC6374294A561 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = AB162403DFC2FC869E47C098;
-			remoteInfo = SwanUIKitDemo;
+			remoteInfo = SwuiteDemo;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -37,15 +37,15 @@
 		3DA00C2EF9D498FD46C21541 /* ControlsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsViewController.swift; sourceTree = "<group>"; };
 		461587714A117C2CA6EA83AE /* AlertShowcaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertShowcaseViewController.swift; sourceTree = "<group>"; };
 		4819780FC502FD75F4462E42 /* ImageShowcaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageShowcaseViewController.swift; sourceTree = "<group>"; };
-		512A49B2153B0D8B6B5D9814 /* SwanUIKitDemoUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SwanUIKitDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		512A49B2153B0D8B6B5D9814 /* SwuiteDemoUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SwuiteDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		750844999A21E25570F9BD83 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		774EA48D0784A24613A40B20 /* DemoAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoAppearance.swift; sourceTree = "<group>"; };
-		77B543CF73A476E3B26CBECE /* SwanUIKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SwanUIKit; path = ..; sourceTree = SOURCE_ROOT; };
-		792413B176D1705258039503 /* SwanUIKitDemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SwanUIKitDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		77B543CF73A476E3B26CBECE /* Swuite */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Swuite; path = ..; sourceTree = SOURCE_ROOT; };
+		792413B176D1705258039503 /* SwuiteDemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SwuiteDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		92DA421DFF8392FCE3C482C0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A235950DE35D8788638D76F2 /* FeatureListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureListViewController.swift; sourceTree = "<group>"; };
 		B45A3F7E9AAD731372B4A72F /* ShadowShowcaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShadowShowcaseViewController.swift; sourceTree = "<group>"; };
-		E32A95719BDA39CC81925FA6 /* SwanUIKitUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwanUIKitUITests.swift; sourceTree = "<group>"; };
+		E32A95719BDA39CC81925FA6 /* SwuiteUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwuiteUITests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,7 +53,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				34D002CDAF188F1CFC57B76C /* SwanUIKit in Frameworks */,
+				34D002CDAF188F1CFC57B76C /* Swuite in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -90,7 +90,7 @@
 		5EEAFAAFBA36818B9E468749 /* Packages */ = {
 			isa = PBXGroup;
 			children = (
-				77B543CF73A476E3B26CBECE /* SwanUIKit */,
+				77B543CF73A476E3B26CBECE /* Swuite */,
 			);
 			name = Packages;
 			sourceTree = "<group>";
@@ -98,7 +98,7 @@
 		89BE58C62C06D66D26C4ABC9 /* UITests */ = {
 			isa = PBXGroup;
 			children = (
-				E32A95719BDA39CC81925FA6 /* SwanUIKitUITests.swift */,
+				E32A95719BDA39CC81925FA6 /* SwuiteUITests.swift */,
 			);
 			path = UITests;
 			sourceTree = "<group>";
@@ -106,8 +106,8 @@
 		E03529BB99FCA826479C6FFF /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				792413B176D1705258039503 /* SwanUIKitDemo.app */,
-				512A49B2153B0D8B6B5D9814 /* SwanUIKitDemoUITests.xctest */,
+				792413B176D1705258039503 /* SwuiteDemo.app */,
+				512A49B2153B0D8B6B5D9814 /* SwuiteDemoUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -115,9 +115,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AB162403DFC2FC869E47C098 /* SwanUIKitDemo */ = {
+		AB162403DFC2FC869E47C098 /* SwuiteDemo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BC3FAA45FC2CE3CBB3536A9C /* Build configuration list for PBXNativeTarget "SwanUIKitDemo" */;
+			buildConfigurationList = BC3FAA45FC2CE3CBB3536A9C /* Build configuration list for PBXNativeTarget "SwuiteDemo" */;
 			buildPhases = (
 				0B7EB838291B6DF7C0E7A388 /* Sources */,
 				B2FC26B0EBF272DBC8E4BE56 /* Frameworks */,
@@ -126,17 +126,17 @@
 			);
 			dependencies = (
 			);
-			name = SwanUIKitDemo;
+			name = SwuiteDemo;
 			packageProductDependencies = (
-				6C75C20E2ED5FB2BC0FEC383 /* SwanUIKit */,
+				6C75C20E2ED5FB2BC0FEC383 /* Swuite */,
 			);
-			productName = SwanUIKitDemo;
-			productReference = 792413B176D1705258039503 /* SwanUIKitDemo.app */;
+			productName = SwuiteDemo;
+			productReference = 792413B176D1705258039503 /* SwuiteDemo.app */;
 			productType = "com.apple.product-type.application";
 		};
-		E5BC02B94C870876384B425C /* SwanUIKitDemoUITests */ = {
+		E5BC02B94C870876384B425C /* SwuiteDemoUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 67A7F5F6FC19E4076D51EA2A /* Build configuration list for PBXNativeTarget "SwanUIKitDemoUITests" */;
+			buildConfigurationList = 67A7F5F6FC19E4076D51EA2A /* Build configuration list for PBXNativeTarget "SwuiteDemoUITests" */;
 			buildPhases = (
 				53039F5210C616AECE8D0B6E /* Sources */,
 			);
@@ -145,11 +145,11 @@
 			dependencies = (
 				ACE567141801C234C6592F91 /* PBXTargetDependency */,
 			);
-			name = SwanUIKitDemoUITests;
+			name = SwuiteDemoUITests;
 			packageProductDependencies = (
 			);
-			productName = SwanUIKitDemoUITests;
-			productReference = 512A49B2153B0D8B6B5D9814 /* SwanUIKitDemoUITests.xctest */;
+			productName = SwuiteDemoUITests;
+			productReference = 512A49B2153B0D8B6B5D9814 /* SwuiteDemoUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -166,7 +166,7 @@
 					};
 				};
 			};
-			buildConfigurationList = EBCC618D66B6973107E478C5 /* Build configuration list for PBXProject "SwanUIKitDemo" */;
+			buildConfigurationList = EBCC618D66B6973107E478C5 /* Build configuration list for PBXProject "SwuiteDemo" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -183,8 +183,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				AB162403DFC2FC869E47C098 /* SwanUIKitDemo */,
-				E5BC02B94C870876384B425C /* SwanUIKitDemoUITests */,
+				AB162403DFC2FC869E47C098 /* SwuiteDemo */,
+				E5BC02B94C870876384B425C /* SwuiteDemoUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -211,7 +211,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0CB63B740183307D447C4F25 /* SwanUIKitUITests.swift in Sources */,
+				0CB63B740183307D447C4F25 /* SwuiteUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -220,7 +220,7 @@
 /* Begin PBXTargetDependency section */
 		ACE567141801C234C6592F91 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = AB162403DFC2FC869E47C098 /* SwanUIKitDemo */;
+			target = AB162403DFC2FC869E47C098 /* SwuiteDemo */;
 			targetProxy = 17EFAB62BA2405887BD68E65 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -236,11 +236,11 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanUIKitDemoUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwuiteDemoUITests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = SwanUIKitDemo;
+				TEST_TARGET_NAME = SwuiteDemo;
 			};
 			name = Release;
 		};
@@ -256,7 +256,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanUIKitDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwuiteDemo;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -273,11 +273,11 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanUIKitDemoUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwuiteDemoUITests;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = SwanUIKitDemo;
+				TEST_TARGET_NAME = SwuiteDemo;
 			};
 			name = Debug;
 		};
@@ -356,7 +356,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwanUIKitDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = org.swansuite.SwuiteDemo;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -422,7 +422,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		67A7F5F6FC19E4076D51EA2A /* Build configuration list for PBXNativeTarget "SwanUIKitDemoUITests" */ = {
+		67A7F5F6FC19E4076D51EA2A /* Build configuration list for PBXNativeTarget "SwuiteDemoUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				7129699C18AA85BBA4821886 /* Debug */,
@@ -431,7 +431,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		BC3FAA45FC2CE3CBB3536A9C /* Build configuration list for PBXNativeTarget "SwanUIKitDemo" */ = {
+		BC3FAA45FC2CE3CBB3536A9C /* Build configuration list for PBXNativeTarget "SwuiteDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8AC5634D643033B01EC7254C /* Debug */,
@@ -440,7 +440,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		EBCC618D66B6973107E478C5 /* Build configuration list for PBXProject "SwanUIKitDemo" */ = {
+		EBCC618D66B6973107E478C5 /* Build configuration list for PBXProject "SwuiteDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8396DC53376D096702BDDE8B /* Debug */,
@@ -459,9 +459,9 @@
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		6C75C20E2ED5FB2BC0FEC383 /* SwanUIKit */ = {
+		6C75C20E2ED5FB2BC0FEC383 /* Swuite */ = {
 			isa = XCSwiftPackageProductDependency;
-			productName = SwanUIKit;
+			productName = Swuite;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

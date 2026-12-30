@@ -3,20 +3,20 @@
 import PackageDescription
 
 let package = Package(
-    name: "SwanUIKit",
+    name: "Swuite",
     platforms: [
         .iOS(.v15),
         .tvOS(.v15)
     ],
     products: [
-        .library(name: "SwanUIKit", targets: ["SwanUIKit"])
+        .library(name: "Swuite", targets: ["Swuite"])
     ],
     dependencies: [
         .package(url: "https://github.com/SwanSuite/SwanCore", from: "1.2.0")
     ],
     targets: [
         .target(
-            name: "SwanUIKit",
+            name: "Swuite",
             dependencies: [
                 .product(
                     name: "SwanCore",
@@ -27,8 +27,8 @@ let package = Package(
             path: "Sources"
         ),
         .testTarget(
-            name: "SwanUIKitTests",
-            dependencies: ["SwanUIKit"],
+            name: "SwuiteTests",
+            dependencies: ["Swuite"],
             path: "Tests"
         )
     ]

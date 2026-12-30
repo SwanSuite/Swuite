@@ -1,13 +1,13 @@
 //
 //  PaddingShowcaseViewController.swift
-//  SwanUIKitDemo
+//  SwuiteDemo
 //
 //  Created by Stanislav Pletnev on 2026-07-19.
 //  Copyright © 2026 Anobisoft. Licensed under the MIT License.
 //
 
 import UIKit
-import SwanUIKit
+import Swuite
 
 @MainActor
 final class PaddingShowcaseViewController: UIViewController {
@@ -41,7 +41,7 @@ final class PaddingShowcaseViewController: UIViewController {
         .alignment(.center)
 
     private let pillLabel = UILabel()
-        .text("SwanUIKit")
+        .text("Swuite")
         .textColor(.systemBlue)
         .font(.systemFont(ofSize: 12, weight: .bold))
         .textAlignment(.center)
@@ -54,7 +54,7 @@ final class PaddingShowcaseViewController: UIViewController {
     private let pillCodeLabel = StatusConsoleLabel().autolayout()
         .text("""
         let pillLabel = UILabel()
-            .text("SwanUIKit")
+            .text("Swuite")
             .textColor(.systemBlue)
             .font(.systemFont(ofSize: 12, weight: .bold))
             .textAlignment(.center)

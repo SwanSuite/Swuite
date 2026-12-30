@@ -1,10 +1,10 @@
-# Возможности SwanUIKit
+# Возможности Swuite
 
-Подключите продукт `SwanUIKit` к таргету SwiftPM. Примеры используют `UIKit` и `SwanUIKit`. Минимум библиотеки — iOS 15 и tvOS 15.
+Подключите продукт `Swuite` к таргету SwiftPM. Примеры используют `UIKit` и `Swuite`. Минимум библиотеки — iOS 15 и tvOS 15.
 
 ```swift
 import UIKit
-import SwanUIKit
+import Swuite
 ```
 
 ## Настройка view и Auto Layout

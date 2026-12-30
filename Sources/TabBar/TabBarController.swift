@@ -1,6 +1,6 @@
 //
 //  TabBarController.swift
-//  SwanUIKit
+//  Swuite
 //
 //  Created by anobisoft on 2026-07-19.
 //  Copyright © 2026 Anobisoft. Licensed under the MIT License.
